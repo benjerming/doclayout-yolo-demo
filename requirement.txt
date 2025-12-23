@@ -1,0 +1,4 @@
+原始项目：https://github.com/opendatalab/DocLayout-YOLO
+在python环境下执行下面命令：
+pip install doclayout-yolo
+pip install huggingface_hub
